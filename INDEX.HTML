@@ -1,0 +1,4884 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PEAKS | Find Your Peak</title>
+
+    <link rel="icon" type="image/png" href="IMAGES/LOGO.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+</head>
+<body>
+<!-- ================= HEADER SECTION ================= -->
+
+<header class="sticky-top bg-white shadow-sm">
+
+    <!-- ANNOUNCEMENT STRIP -->
+
+    <section class="bg-success text-white py-2">
+
+        <div class="container-fluid">
+
+            <div class="row align-items-center text-center">
+
+                <div class="col-2">
+                    <i class="bi bi-tree-fill"></i>
+                </div>
+
+                <div class="col-8 fw-semibold">
+                    Discover India. Find Your Peak.
+                </div>
+
+                <div class="col-2">
+                    <i class="bi bi-tree-fill"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MAIN NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-xl bg-white">
+
+        <div class="container-fluid px-lg-5">
+
+            <div class="row w-100 align-items-center g-0">
+
+                <!-- LOGO -->
+
+                <div class="col-8 col-xl-2">
+
+                    <a class="navbar-brand" href="#home">
+
+                        <img src="IMAGES/LOGO.png"
+                             alt="PEAKS Logo"
+                             width="170"
+                             class="img-fluid">
+
+                    </a>
+
+                </div>
+
+
+                <!-- MOBILE TOGGLE -->
+
+                <div class="col-4 d-xl-none text-end">
+
+                    <button class="navbar-toggler"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#peaksNavbar"
+                            aria-controls="peaksNavbar"
+                            aria-expanded="false"
+                            aria-label="Toggle navigation">
+
+                        <span class="navbar-toggler-icon"></span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- NAVBAR CONTENT -->
+
+                <div class="col-12 col-xl-10">
+
+                    <div class="collapse navbar-collapse"
+                         id="peaksNavbar">
+
+                        <div class="row w-100 align-items-center g-0">
+
+
+                            <!-- NAVIGATION LINKS -->
+
+                            <div class="col-12 col-xl-9">
+
+                                <ul class="navbar-nav justify-content-center
+                                           align-items-xl-center gap-2 py-2">
+
+
+                                    <!-- HOME -->
+
+                                    <li class="nav-item">
+
+                                        <a href="#home"
+                                           class="btn btn-outline-success
+                                                  border-0 rounded-pill
+                                                  fw-bold px-3">
+
+                                            <i class="bi bi-house-door me-1"></i>
+
+                                            Home
+
+                                        </a>
+
+                                    </li>
+
+
+                                    <!-- TREKS DROPDOWN -->
+
+                                    <li class="nav-item">
+
+                                        <div class="btn-group">
+
+                                            <a href="#treks"
+                                               class="btn btn-outline-success
+                                                      border-0 fw-bold
+                                                      rounded-start-pill ps-3">
+
+                                                Treks
+
+                                            </a>
+
+                                            <button type="button"
+                                                    class="btn btn-outline-success
+                                                           border-0 dropdown-toggle
+                                                           dropdown-toggle-split
+                                                           rounded-end-pill pe-3"
+                                                    data-bs-toggle="dropdown"
+                                                    aria-expanded="false"
+                                                    aria-label="Open trek categories">
+                                            </button>
+
+
+                                            <ul class="dropdown-menu
+                                                       border-0 shadow rounded-3 p-2">
+
+                                                <li>
+
+                                                    <a href="#treks"
+                                                       class="dropdown-item rounded-2 py-2">
+
+                                                        <i class="bi bi-compass me-2"></i>
+
+                                                        All Treks
+
+                                                    </a>
+
+                                                </li>
+
+                                                <li>
+                                                    <hr class="dropdown-divider">
+                                                </li>
+
+                                                <li>
+
+                                                    <a href="#beginner"
+                                                       class="dropdown-item rounded-2 py-2">
+
+                                                        <i class="bi bi-circle-fill
+                                                                  text-success me-2"></i>
+
+                                                        Beginner Treks
+
+                                                    </a>
+
+                                                </li>
+
+                                                <li>
+
+                                                    <a href="#midlevel"
+                                                       class="dropdown-item rounded-2 py-2">
+
+                                                        <i class="bi bi-circle-fill
+                                                                  text-warning me-2"></i>
+
+                                                        Mid-Level Treks
+
+                                                    </a>
+
+                                                </li>
+
+                                                <li>
+
+                                                    <a href="#hardlevel"
+                                                       class="dropdown-item rounded-2 py-2">
+
+                                                        <i class="bi bi-circle-fill
+                                                                  text-danger me-2"></i>
+
+                                                        Hard-Level Treks
+
+                                                    </a>
+
+                                                </li>
+
+                                            </ul>
+
+                                        </div>
+
+                                    </li>
+
+
+                                    <!-- ADVENTURES DROPDOWN -->
+
+                                    <li class="nav-item">
+
+                                        <div class="btn-group">
+
+                                            <a href="#adventures"
+                                               class="btn btn-outline-success
+                                                      border-0 fw-bold
+                                                      rounded-start-pill ps-3">
+
+                                                Adventures
+
+                                            </a>
+
+                                            <button type="button"
+                                                    class="btn btn-outline-success
+                                                           border-0 dropdown-toggle
+                                                           dropdown-toggle-split
+                                                           rounded-end-pill pe-3"
+                                                    data-bs-toggle="dropdown"
+                                                    aria-expanded="false"
+                                                    aria-label="Open adventure categories">
+                                            </button>
+
+
+                                            <ul class="dropdown-menu
+                                                       border-0 shadow rounded-3 p-2">
+
+                                                <li>
+
+                                                    <a href="#adventures"
+                                                       class="dropdown-item rounded-2 py-2">
+
+                                                        <i class="bi bi-compass me-2"></i>
+
+                                                        All Adventures
+
+                                                    </a>
+
+                                                </li>
+
+                                                <li>
+                                                    <hr class="dropdown-divider">
+                                                </li>
+
+                                                <li>
+
+                                                    <a href="#land"
+                                                       class="dropdown-item rounded-2 py-2">
+
+                                                        <i class="bi bi-tree-fill
+                                                                  text-success me-2"></i>
+
+                                                        Land Adventures
+
+                                                    </a>
+
+                                                </li>
+
+                                                <li>
+
+                                                    <a href="#water"
+                                                       class="dropdown-item rounded-2 py-2">
+
+                                                        <i class="bi bi-water
+                                                                  text-primary me-2"></i>
+
+                                                        Water Adventures
+
+                                                    </a>
+
+                                                </li>
+
+                                                <li>
+
+                                                    <a href="#air"
+                                                       class="dropdown-item rounded-2 py-2">
+
+                                                        <i class="bi bi-wind
+                                                                  text-warning me-2"></i>
+
+                                                        Air Adventures
+
+                                                    </a>
+
+                                                </li>
+
+                                            </ul>
+
+                                        </div>
+
+                                    </li>
+
+
+                                    <!-- DESTINATIONS -->
+
+                                    <li class="nav-item">
+
+                                        <a href="#destinations"
+                                           class="btn btn-outline-success
+                                                  border-0 rounded-pill
+                                                  fw-bold px-3">
+
+                                            Destinations
+
+                                        </a>
+
+                                    </li>
+
+
+                                    <!-- ABOUT US -->
+
+                                    <li class="nav-item">
+
+                                        <a href="#about"
+                                           class="btn btn-outline-success
+                                                  border-0 rounded-pill
+                                                  fw-bold px-3">
+
+                                            <i class="bi bi-people me-1"></i>
+
+                                            About Us
+
+                                        </a>
+
+                                    </li>
+
+                                </ul>
+
+                            </div>
+
+
+                            <!-- PLAN A TRIP AND ACCOUNT -->
+
+                            <div class="col-12 col-xl-3">
+
+                                <div class="d-flex align-items-center
+                                            justify-content-xl-end gap-3 py-2">
+
+
+                                    <!-- MY BOOKINGS BUTTON -->
+
+                                        <button type="button"
+                                                class="btn btn-outline-success rounded-pill fw-semibold"
+                                                id="my-bookings-btn">
+
+                                            <i class="bi bi-ticket-perforated me-1"></i>
+
+                                            My Bookings
+
+                                        </button>
+
+                                    <!-- ACCOUNT ICON -->
+
+                                    <button type="button"
+                                                id="account-btn"
+                                                class="btn btn-outline-success border-0
+                                                    rounded-circle fs-4"
+                                                aria-label="Open Account">
+
+                                            <i class="bi bi-person-circle"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= COLOURFUL DIVIDER ================= -->
+
+    <div class="container-fluid p-0">
+
+        <div class="row g-0">
+
+            <div class="col bg-success py-1"></div>
+
+            <div class="col bg-warning py-1"></div>
+
+            <div class="col bg-info py-1"></div>
+
+            <div class="col bg-danger py-1"></div>
+
+            <div class="col bg-primary py-1"></div>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ================= END HEADER SECTION ================= -->
+
+<!-- HERO SECTION -->
+<section id="home" class="position-relative">
+
+    <div class="container-fluid p-0">
+
+        <div class="row g-0">
+
+            <div class="col-12 position-relative">
+
+                <!-- HERO BACKGROUND -->
+                <img src="IMAGES/HERO.WEBP"
+                     alt="Indian Himalayan mountains and flowers"
+                     class="w-100 d-block"
+                      height="700">
+
+                <!-- HERO CONTENT -->
+                <div class="position-absolute top-0 start-0
+                            w-100 h-100">
+
+                    <div class="container-fluid px-lg-5 h-100">
+
+                        <div class="row h-100 align-items-center">
+
+                            <!-- LEFT CONTENT -->
+                            <div class="col-lg-6 text-white pb-lg-5">
+
+                                <p class="fw-semibold text-uppercase mb-3">
+                                    Explore &nbsp; • &nbsp;
+                                    Trek &nbsp; • &nbsp;
+                                    Discover
+                                </p>
+
+                                <!-- MAIN HEADING -->
+                                <h1 class="display-3 fw-bold font-monospace">
+
+                                    The Mountains<br>
+
+                                    Are <span class="text-warning">Calling.</span>
+
+                                </h1>
+
+                                <!-- DESCRIPTION -->
+                                <p class="fs-5 mb-4">
+
+                                    Discover India's breathtaking trails,<br>
+                                    scenic landscapes and unforgettable adventures.
+
+                                </p>
+
+                                <!-- ADVENTURE FEATURES -->
+                                <div class="row g-2 mb-4">
+
+                                    <div class="col-12 col-xl-8">
+
+                                        <div class="row g-2 text-center">
+
+                                            <!-- SCENIC TREKS -->
+                                            <div class="col-4 border-end border-light">
+
+                                                <i class="bi bi-signpost-split
+                                                          text-warning fs-2"></i>
+
+                                                <div>
+                                                    Scenic<br>Treks
+                                                </div>
+
+                                            </div>
+
+                                            <!-- ADVENTURE ACTIVITIES -->
+                                            <div class="col-4 border-end border-light">
+
+                                                <i class="bi bi-compass
+                                                          text-warning fs-2"></i>
+
+                                                <div>
+                                                    Adventure<br>Activities
+                                                </div>
+
+                                            </div>
+
+                                            <!-- TOP DESTINATIONS -->
+                                            <div class="col-4">
+
+                                                <i class="bi bi-geo-alt-fill
+                                                          text-warning fs-2"></i>
+
+                                                <div>
+                                                    Top<br>Destinations
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- BUTTONS -->
+                                <div class="d-flex flex-wrap gap-3">
+
+                                    <a href="#plan"
+                                       class="btn btn-warning rounded-pill
+                                              px-4 py-3 fw-bold">
+
+                                        <i class="bi bi-backpack me-2"></i>
+                                        Plan Your Trip
+                                        <i class="bi bi-arrow-right ms-2"></i>
+
+                                    </a>
+
+                                    <a href="#treks"
+                                       class="btn btn-outline-light
+                                              rounded-pill px-4 py-3 fw-bold">
+
+                                        Explore Treks
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <!-- RIGHT CONTENT -->
+                            <div class="col-lg-6">
+
+                                <!-- POLAROID PHOTOS WILL COME HERE -->
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- BOTTOM FEATURE STRIP -->
+                <div class="position-absolute bottom-0 start-0
+                            w-100 h-25 d-none d-xl-flex
+                            align-items-center pt-5">
+
+                    <div class="container">
+
+                        <div class="row text-success align-items-center">
+
+                            <!-- GUIDED TREKS -->
+                            <div class="col-3 border-end border-success">
+
+                                <div class="row align-items-center">
+
+                                    <div class="col-3 text-center">
+
+                                        <i class="bi bi-signpost-split fs-1"></i>
+
+                                    </div>
+
+                                    <div class="col-9">
+
+                                        <h5 class="fw-bold mb-1">
+                                            Guided Treks
+                                        </h5>
+
+                                        <small class="text-dark">
+                                            With expert support
+                                        </small>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- EXPLORE INDIA -->
+                            <div class="col-3 border-end border-success">
+
+                                <div class="row align-items-center">
+
+                                    <div class="col-3 text-center">
+
+                                        <i class="bi bi-binoculars fs-1"></i>
+
+                                    </div>
+
+                                    <div class="col-9">
+
+                                        <h5 class="fw-bold mb-1">
+                                            Explore India
+                                        </h5>
+
+                                        <small class="text-dark">
+                                            Discover new trails
+                                        </small>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- FLEXIBLE PLANNING -->
+                            <div class="col-3 border-end border-success">
+
+                                <div class="row align-items-center">
+
+                                    <div class="col-3 text-center">
+
+                                        <i class="bi bi-calendar-check fs-1"></i>
+
+                                    </div>
+
+                                    <div class="col-9">
+
+                                        <h5 class="fw-bold mb-1">
+                                            Flexible Planning
+                                        </h5>
+
+                                        <small class="text-dark">
+                                            Your trip, your way
+                                        </small>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- RESPONSIBLE TRAVEL -->
+                            <div class="col-3">
+
+                                <div class="row align-items-center">
+
+                                    <div class="col-3 text-center">
+
+                                        <i class="bi bi-tree fs-1"></i>
+
+                                    </div>
+
+                                    <div class="col-9">
+
+                                        <h5 class="fw-bold mb-1">
+                                            Responsible Travel
+                                        </h5>
+
+                                        <small class="text-dark">
+                                            Travel. Explore. Preserve.
+                                        </small>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TREKS SECTION ================= -->
+
+<section id="treks" class="bg-white py-5">
+
+    <div class="container">
+
+        <!-- SECTION HEADING -->
+        <div class="row text-center mb-5">
+
+            <div class="col-12">
+
+                <p class="text-success fw-bold text-uppercase mb-2">
+                    <i class="bi bi-flower1 text-warning"></i>
+                    Your Next Adventure Awaits
+                    <i class="bi bi-flower1 text-warning"></i>
+                </p>
+
+                <h2 class="display-5 fw-bold text-success">
+                    India's Most Iconic Treks
+                </h2>
+
+                <p class="text-secondary fs-5">
+                    From blooming valleys to breathtaking
+                    Himalayan peaks.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= TREKKING CARDS ================= -->
+
+        <div class="row g-4">
+
+
+            <!-- KEDARKANTHA TREK -->
+
+            <div class="col-12 col-md-6 col-lg-4"
+                 id="beginner">
+
+                <div class="card h-100 border-0 shadow
+                            rounded-4 overflow-hidden">
+
+                    <!-- IMAGE -->
+                    <div class="position-relative bg-light">
+
+                        <img src="IMAGES/KEDARKANTHA.jpg"
+                             alt="Kedarkantha Trek"
+                             class="w-100 object-fit-contain d-block"
+                             height="230">
+
+                        <span class="badge bg-success rounded-pill
+                                     position-absolute top-0 start-0
+                                     m-3 px-3 py-2">
+                            Beginner
+                        </span>
+
+                    </div>
+
+                    <!-- CARD BODY -->
+                    <div class="card-body p-4">
+
+                        <h4 class="fw-bold text-success">
+                            Kedarkantha Trek
+                        </h4>
+
+                        <p class="text-secondary">
+                            <i class="bi bi-geo-alt-fill text-danger"></i>
+                            Uttarakhand, India
+                        </p>
+
+                        <p class="text-secondary">
+                            Discover snowy trails, beautiful pine
+                            forests and breathtaking mountain views.
+                        </p>
+
+                        <div class="row g-2">
+
+                            <div class="col-6">
+                                <i class="bi bi-calendar3 text-success"></i>
+                                5 Days
+                            </div>
+
+                            <div class="col-6">
+                                <i class="bi bi-snow text-success"></i>
+                                Dec - Apr
+                            </div>
+
+                        </div>
+
+                        <hr>
+
+                        <div class="row align-items-center">
+
+                            <div class="col-6">
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <h4 class="text-success fw-bold mb-0">
+                                    ₹6,499
+                                </h4>
+
+                                <small>Per Person</small>
+
+                            </div>
+
+                            <div class="col-6 text-end">
+
+                                <button type="button"
+                                    class="btn btn-success rounded-pill explore-btn"
+                                    data-id="trek01">
+                                    Explore
+                                    <i class="bi bi-arrow-right"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- TRIUND TREK -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card h-100 border-0 shadow
+                            rounded-4 overflow-hidden">
+
+                    <div class="position-relative bg-light">
+
+                        <img src="IMAGES/Triund.png"
+                             alt="Triund Trek"
+                             class="w-100 object-fit-contain d-block"
+                             height="230">
+
+                        <span class="badge bg-success rounded-pill
+                                     position-absolute top-0 start-0
+                                     m-3 px-3 py-2">
+                            Beginner
+                        </span>
+
+                    </div>
+
+                    <div class="card-body p-4">
+
+                        <h4 class="fw-bold text-success">
+                            Triund Trek
+                        </h4>
+
+                        <p class="text-secondary">
+                            <i class="bi bi-geo-alt-fill text-danger"></i>
+                            Himachal Pradesh, India
+                        </p>
+
+                        <p class="text-secondary">
+                            Walk through scenic forests and enjoy
+                            beautiful views of the Dhauladhar range.
+                        </p>
+
+                        <div class="row g-2">
+
+                            <div class="col-6">
+                                <i class="bi bi-calendar3 text-success"></i>
+                                2 Days
+                            </div>
+
+                            <div class="col-6">
+                                <i class="bi bi-sun text-success"></i>
+                                Mar - Jun
+                            </div>
+
+                        </div>
+
+                        <hr>
+
+                        <div class="row align-items-center">
+
+                            <div class="col-6">
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <h4 class="text-success fw-bold mb-0">
+                                    ₹2,499
+                                </h4>
+
+                                <small>Per Person</small>
+
+                            </div>
+
+                            <div class="col-6 text-end">
+
+                                <button type="button"
+                                    class="btn btn-success rounded-pill explore-btn"
+                                    data-id="trek02">
+                                    Explore
+                                    <i class="bi bi-arrow-right"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- VALLEY OF FLOWERS TREK -->
+
+            <div class="col-12 col-md-6 col-lg-4"
+                 id="midlevel">
+
+                <div class="card h-100 border-0 shadow
+                            rounded-4 overflow-hidden">
+
+                    <div class="position-relative bg-light">
+
+                        <img src="IMAGES/VALLEY.jpg"
+                             alt="Valley of Flowers"
+                             class="w-100 object-fit-contain d-block"
+                             height="230">
+
+                        <span class="badge bg-warning text-dark
+                                     rounded-pill position-absolute
+                                     top-0 start-0 m-3 px-3 py-2">
+                            Mid-Level
+                        </span>
+
+                    </div>
+
+                    <div class="card-body p-4">
+
+                        <h4 class="fw-bold text-success">
+                            Valley of Flowers
+                        </h4>
+
+                        <p class="text-secondary">
+                            <i class="bi bi-geo-alt-fill text-danger"></i>
+                            Uttarakhand, India
+                        </p>
+
+                        <p class="text-secondary">
+                            Explore colourful alpine flowers,
+                            peaceful valleys and Himalayan landscapes.
+                        </p>
+
+                        <div class="row g-2">
+
+                            <div class="col-6">
+                                <i class="bi bi-calendar3 text-success"></i>
+                                6 Days
+                            </div>
+
+                            <div class="col-6">
+                                <i class="bi bi-flower1 text-success"></i>
+                                Jul - Sep
+                            </div>
+
+                        </div>
+
+                        <hr>
+
+                        <div class="row align-items-center">
+
+                            <div class="col-6">
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <h4 class="text-success fw-bold mb-0">
+                                    ₹8,499
+                                </h4>
+
+                                <small>Per Person</small>
+
+                            </div>
+
+                            <div class="col-6 text-end">
+
+                                <button type="button"
+                                        class="btn btn-success rounded-pill explore-btn"
+                                        data-id="trek03">
+                                    Explore
+                                    <i class="bi bi-arrow-right"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HAMPTA PASS TREK -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card h-100 border-0 shadow
+                            rounded-4 overflow-hidden">
+
+                    <div class="position-relative bg-light">
+
+                        <img src="IMAGES/HAMPTA.jpg"
+                             alt="Hampta Pass Trek"
+                             class="w-100 object-fit-contain d-block"
+                             height="230">
+
+                        <span class="badge bg-warning text-dark
+                                     rounded-pill position-absolute
+                                     top-0 start-0 m-3 px-3 py-2">
+                            Mid-Level
+                        </span>
+
+                    </div>
+
+                    <div class="card-body p-4">
+
+                        <h4 class="fw-bold text-success">
+                            Hampta Pass Trek
+                        </h4>
+
+                        <p class="text-secondary">
+                            <i class="bi bi-geo-alt-fill text-danger"></i>
+                            Himachal Pradesh, India
+                        </p>
+
+                        <p class="text-secondary">
+                            Journey through green valleys, rocky
+                            mountain passes and dramatic landscapes.
+                        </p>
+
+                        <div class="row g-2">
+
+                            <div class="col-6">
+                                <i class="bi bi-calendar3 text-success"></i>
+                                5 Days
+                            </div>
+
+                            <div class="col-6">
+                                <i class="bi bi-sun text-success"></i>
+                                Jun - Sep
+                            </div>
+
+                        </div>
+
+                        <hr>
+
+                        <div class="row align-items-center">
+
+                            <div class="col-6">
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <h4 class="text-success fw-bold mb-0">
+                                    ₹9,499
+                                </h4>
+
+                                <small>Per Person</small>
+
+                            </div>
+
+                            <div class="col-6 text-end">
+
+                                <button type="button"
+                                        class="btn btn-success rounded-pill explore-btn"
+                                        data-id="trek04">
+                                    Explore
+                                    <i class="bi bi-arrow-right"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- KALSUBAI TREK -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card h-100 border-0 shadow
+                            rounded-4 overflow-hidden">
+
+                    <div class="position-relative bg-light">
+
+                        <img src="IMAGES/KALSUBAI.jpg"
+                             alt="Kalsubai Trek"
+                             class="w-100 object-fit-contain d-block"
+                             height="230">
+
+                        <span class="badge bg-warning text-dark
+                                     rounded-pill position-absolute
+                                     top-0 start-0 m-3 px-3 py-2">
+                            Mid-Level
+                        </span>
+
+                    </div>
+
+                    <div class="card-body p-4">
+
+                        <h4 class="fw-bold text-success">
+                            Kalsubai Trek
+                        </h4>
+
+                        <p class="text-secondary">
+                            <i class="bi bi-geo-alt-fill text-danger"></i>
+                            Maharashtra, India
+                        </p>
+
+                        <p class="text-secondary">
+                            Climb Maharashtra's highest peak and
+                            experience the beauty of the Sahyadris.
+                        </p>
+
+                        <div class="row g-2">
+
+                            <div class="col-6">
+                                <i class="bi bi-calendar3 text-success"></i>
+                                1 Day
+                            </div>
+
+                            <div class="col-6">
+                                <i class="bi bi-cloud-rain text-success"></i>
+                                Jun - Sep
+                            </div>
+
+                        </div>
+
+                        <hr>
+
+                        <div class="row align-items-center">
+
+                            <div class="col-6">
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <h4 class="text-success fw-bold mb-0">
+                                    ₹1,499
+                                </h4>
+
+                                <small>Per Person</small>
+
+                            </div>
+
+                            <div class="col-6 text-end">
+
+                                <button type="button"
+                                        class="btn btn-success rounded-pill explore-btn"
+                                        data-id="trek05">
+                                    Explore
+                                    <i class="bi bi-arrow-right"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- GOECHALA TREK -->
+
+            <div class="col-12 col-md-6 col-lg-4"
+                 id="hardlevel">
+
+                <div class="card h-100 border-0 shadow
+                            rounded-4 overflow-hidden">
+
+                    <div class="position-relative bg-light">
+
+                        <img src="IMAGES/GOECHALA.jpg"
+                             alt="Goechala Trek"
+                             class="w-100 object-fit-contain d-block"
+                             height="230">
+
+                        <span class="badge bg-danger rounded-pill
+                                     position-absolute top-0 start-0
+                                     m-3 px-3 py-2">
+                            Hard-Level
+                        </span>
+
+                    </div>
+
+                    <div class="card-body p-4">
+
+                        <h4 class="fw-bold text-success">
+                            Goechala Trek
+                        </h4>
+
+                        <p class="text-secondary">
+                            <i class="bi bi-geo-alt-fill text-danger"></i>
+                            Sikkim, India
+                        </p>
+
+                        <p class="text-secondary">
+                            Challenge yourself with high-altitude
+                            trails and spectacular Kanchenjunga views.
+                        </p>
+
+                        <div class="row g-2">
+
+                            <div class="col-6">
+                                <i class="bi bi-calendar3 text-success"></i>
+                                10 Days
+                            </div>
+
+                            <div class="col-6">
+                                <i class="bi bi-cloud-sun text-success"></i>
+                                Oct - Nov
+                            </div>
+
+                        </div>
+
+                        <hr>
+
+                        <div class="row align-items-center">
+
+                            <div class="col-6">
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <h4 class="text-success fw-bold mb-0">
+                                    ₹18,999
+                                </h4>
+
+                                <small>Per Person</small>
+
+                            </div>
+
+                            <div class="col-6 text-end">
+
+                                <button type="button"
+                                        class="btn btn-success rounded-pill explore-btn"
+                                        data-id="trek06">
+                                    Explore
+                                    <i class="bi bi-arrow-right"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ADVENTURES SECTION ================= -->
+
+<section id="adventures" class="bg-light py-5">
+
+    <div class="container">
+
+        <!-- SECTION HEADING -->
+
+        <div class="row text-center mb-5">
+
+            <div class="col-12">
+
+                <p class="text-success fw-bold text-uppercase mb-2">
+                    <i class="bi bi-stars text-warning"></i>
+                    Break Free From The Ordinary
+                    <i class="bi bi-stars text-warning"></i>
+                </p>
+
+                <h2 class="display-5 fw-bold text-success">
+                    Life Is Better Outside.
+                </h2>
+
+                <p class="text-secondary fs-5">
+                    On land, in water or above the clouds.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= LAND ADVENTURES ================= -->
+
+        <div class="row mb-3" id="land">
+
+            <div class="col-12">
+
+                <h3 class="fw-bold text-success
+                           border-start border-success border-4 ps-3">
+
+                    <i class="bi bi-tree-fill me-2"></i>
+                    Land Adventures
+
+                </h3>
+
+                <p class="text-secondary ps-3">
+                    Explore the terrain and challenge your limits.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="row g-4 mb-5">
+
+
+            <!-- ROCK CLIMBING -->
+
+            <div class="col-12 col-lg-6">
+
+                <div class="card border-0 shadow-sm
+                            rounded-4 overflow-hidden h-100">
+
+                    <div class="row g-0 h-100">
+
+                        <div class="col-12 col-md-5 bg-light">
+
+                            <img src="IMAGES/ROCKCLIMBING.jpg"
+                                 alt="Rock Climbing"
+                                 class="w-100 h-100 object-fit-cover">
+
+                        </div>
+
+                        <div class="col-12 col-md-7">
+
+                            <div class="card-body p-4">
+
+                                <span class="badge bg-success rounded-pill mb-2">
+                                    Land Adventure
+                                </span>
+
+                                <h4 class="fw-bold text-success">
+                                    Rock Climbing
+                                </h4>
+
+                                <p class="text-secondary small">
+                                    <i class="bi bi-geo-alt-fill text-danger"></i>
+                                    Badami, Karnataka
+                                </p>
+
+                                <p class="small text-secondary">
+                                    Challenge yourself on stunning
+                                    natural sandstone rock formations.
+                                </p>
+
+                                <hr>
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <div class="d-flex justify-content-between
+                                            align-items-center">
+
+                                    <h4 class="fw-bold text-success mb-0">
+                                        ₹1,499
+                                    </h4>
+
+                                    <button type="button"
+                                        class="btn btn-success rounded-pill explore-btn"
+                                        data-id="adv01">
+                                        Explore
+                                        <i class="bi bi-arrow-right"></i>
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOUNTAIN BIKING -->
+
+            <div class="col-12 col-lg-6">
+
+                <div class="card border-0 shadow-sm
+                            rounded-4 overflow-hidden h-100">
+
+                    <div class="row g-0 h-100">
+
+                        <div class="col-12 col-md-5 bg-light">
+
+                            <img src="IMAGES/MOUNTAINBIKING.jpg"
+                                 alt="Mountain Biking"
+                                 class="w-100 h-100 object-fit-cover">
+
+                        </div>
+
+                        <div class="col-12 col-md-7">
+
+                            <div class="card-body p-4">
+
+                                <span class="badge bg-success rounded-pill mb-2">
+                                    Land Adventure
+                                </span>
+
+                                <h4 class="fw-bold text-success">
+                                    Mountain Biking
+                                </h4>
+
+                                <p class="text-secondary small">
+                                    <i class="bi bi-geo-alt-fill text-danger"></i>
+                                    Manali, Himachal Pradesh
+                                </p>
+
+                                <p class="small text-secondary">
+                                    Ride through mountain trails,
+                                    forests and scenic landscapes.
+                                </p>
+
+                                <hr>
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <div class="d-flex justify-content-between
+                                            align-items-center">
+
+                                    <h4 class="fw-bold text-success mb-0">
+                                        ₹2,499
+                                    </h4>
+
+                                            <button type="button"
+                                                    class="btn btn-success rounded-pill explore-btn"
+                                                    data-id="adv02">
+
+                                        Explore
+                                        <i class="bi bi-arrow-right"></i>
+
+                                            </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= WATER ADVENTURES ================= -->
+
+        <div class="row mb-3" id="water">
+
+            <div class="col-12">
+
+                <h3 class="fw-bold text-primary
+                           border-start border-primary border-4 ps-3">
+
+                    <i class="bi bi-water me-2"></i>
+                    Water Adventures
+
+                </h3>
+
+                <p class="text-secondary ps-3">
+                    Dive deeper and discover a different world.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="row g-4 mb-5">
+
+
+            <!-- RIVER RAFTING -->
+
+            <div class="col-12 col-lg-6">
+
+                <div class="card border-0 shadow-sm
+                            rounded-4 overflow-hidden h-100">
+
+                    <div class="row g-0 h-100">
+
+                        <div class="col-12 col-md-5 bg-light">
+
+                            <img src="IMAGES/RAFTING.jpg"
+                                 alt="River Rafting"
+                                 class="w-100 h-100 object-fit-contain">
+
+                        </div>
+
+                        <div class="col-12 col-md-7">
+
+                            <div class="card-body p-4">
+
+                                <span class="badge bg-primary rounded-pill mb-2">
+                                    Water Adventure
+                                </span>
+
+                                <h4 class="fw-bold text-primary">
+                                    River Rafting
+                                </h4>
+
+                                <p class="text-secondary small">
+                                    <i class="bi bi-geo-alt-fill text-danger"></i>
+                                    Rishikesh, Uttarakhand
+                                </p>
+
+                                <p class="small text-secondary">
+                                    Experience thrilling river rapids
+                                    surrounded by beautiful mountains.
+                                </p>
+
+                                <hr>
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <div class="d-flex justify-content-between
+                                            align-items-center">
+
+                                    <h4 class="fw-bold text-primary mb-0">
+                                        ₹999
+                                    </h4>
+
+                                    <button type="button"
+                                        class="btn btn-success rounded-pill explore-btn"
+                                        data-id="adv03">
+                                        Explore
+                                        <i class="bi bi-arrow-right"></i>
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SCUBA DIVING -->
+
+            <div class="col-12 col-lg-6">
+
+                <div class="card border-0 shadow-sm
+                            rounded-4 overflow-hidden h-100">
+
+                    <div class="row g-0 h-100">
+
+                        <div class="col-12 col-md-5 bg-light">
+
+                            <img src="IMAGES/SCUBA.jpg"
+                                 alt="Scuba Diving"
+                                 class="w-100 h-100 object-fit-contain">
+
+                        </div>
+
+                        <div class="col-12 col-md-7">
+
+                            <div class="card-body p-4">
+
+                                <span class="badge bg-primary rounded-pill mb-2">
+                                    Water Adventure
+                                </span>
+
+                                <h4 class="fw-bold text-primary">
+                                    Scuba Diving
+                                </h4>
+
+                                <p class="text-secondary small">
+                                    <i class="bi bi-geo-alt-fill text-danger"></i>
+                                    Andaman Islands
+                                </p>
+
+                                <p class="small text-secondary">
+                                    Discover colourful coral reefs
+                                    and incredible marine life.
+                                </p>
+
+                                <hr>
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <div class="d-flex justify-content-between
+                                            align-items-center">
+
+                                    <h4 class="fw-bold text-primary mb-0">
+                                        ₹3,499
+                                    </h4>
+
+                                    <button type="button"
+                                        class="btn btn-success rounded-pill explore-btn"
+                                        data-id="adv04">
+                                        Explore
+                                        <i class="bi bi-arrow-right"></i>
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= AIR ADVENTURES ================= -->
+
+        <div class="row mb-3" id="air">
+
+            <div class="col-12">
+
+                <h3 class="fw-bold text-warning-emphasis
+                           border-start border-warning border-4 ps-3">
+
+                    <i class="bi bi-wind me-2"></i>
+                    Air Adventures
+
+                </h3>
+
+                <p class="text-secondary ps-3">
+                    Rise above the ordinary and embrace the sky.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="row g-4">
+
+
+            <!-- PARAGLIDING -->
+
+            <div class="col-12 col-lg-6">
+
+                <div class="card border-0 shadow-sm
+                            rounded-4 overflow-hidden h-100">
+
+                    <div class="row g-0 h-100">
+
+                        <div class="col-12 col-md-5 bg-light">
+
+                            <img src="IMAGES/PARAGLIDING.jpg"
+                                 alt="Paragliding"
+                                 class="w-100 h-100 object-fit-contain">
+
+                        </div>
+
+                        <div class="col-12 col-md-7">
+
+                            <div class="card-body p-4">
+
+                                <span class="badge bg-warning text-dark
+                                             rounded-pill mb-2">
+                                    Air Adventure
+                                </span>
+
+                                <h4 class="fw-bold text-warning-emphasis">
+                                    Paragliding
+                                </h4>
+
+                                <p class="text-secondary small">
+                                    <i class="bi bi-geo-alt-fill text-danger"></i>
+                                    Bir Billing, Himachal Pradesh
+                                </p>
+
+                                <p class="small text-secondary">
+                                    Glide above scenic valleys and
+                                    experience breathtaking aerial views.
+                                </p>
+
+                                <hr>
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <div class="d-flex justify-content-between
+                                            align-items-center">
+
+                                    <h4 class="fw-bold text-warning-emphasis mb-0">
+                                        ₹2,999
+                                    </h4>
+
+                                    <button type="button"
+                                        class="btn btn-success rounded-pill explore-btn"
+                                        data-id="adv05">
+                                        Explore
+                                        <i class="bi bi-arrow-right"></i>
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SKYDIVING -->
+
+            <div class="col-12 col-lg-6">
+
+                <div class="card border-0 shadow-sm
+                            rounded-4 overflow-hidden h-100">
+
+                    <div class="row g-0 h-100">
+
+                        <div class="col-12 col-md-5 bg-light">
+
+                            <img src="IMAGES/SKYDIVING.jpg"
+                                 alt="Skydiving"
+                                 class="w-100 h-100 object-fit-contain">
+
+                        </div>
+
+                        <div class="col-12 col-md-7">
+
+                            <div class="card-body p-4">
+
+                                <span class="badge bg-warning text-dark
+                                             rounded-pill mb-2">
+                                    Air Adventure
+                                </span>
+
+                                <h4 class="fw-bold text-warning-emphasis">
+                                    Skydiving
+                                </h4>
+
+                                <p class="text-secondary small">
+                                    <i class="bi bi-geo-alt-fill text-danger"></i>
+                                    Narnaul, Haryana
+                                </p>
+
+                                <p class="small text-secondary">
+                                    Experience the excitement of
+                                    freefall and incredible views.
+                                </p>
+
+                                <hr>
+
+                                <small class="text-secondary">
+                                    Starting from
+                                </small>
+
+                                <div class="d-flex justify-content-between
+                                            align-items-center">
+
+                                    <h4 class="fw-bold text-warning-emphasis mb-0">
+                                        ₹27,499
+                                    </h4>
+
+                                    <button type="button"
+                                        class="btn btn-success rounded-pill explore-btn"
+                                        data-id="adv06">
+                                        Explore
+                                        <i class="bi bi-arrow-right"></i>
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= DESTINATIONS SECTION ================= -->
+
+<section id="destinations" class="bg-white py-5">
+
+    <div class="container">
+
+        <!-- SECTION HEADING -->
+
+        <div class="row text-center mb-5">
+
+            <div class="col-12">
+
+                <p class="text-success fw-bold text-uppercase mb-2">
+
+                    <i class="bi bi-globe-central-south-asia text-warning"></i>
+
+                    One Country. Endless Adventures.
+
+                    <i class="bi bi-globe-central-south-asia text-warning"></i>
+
+                </p>
+
+                <h2 class="display-5 fw-bold text-success">
+                    Discover Incredible India.
+                </h2>
+
+                <p class="text-secondary fs-5">
+                    Find your next adventure across India's
+                    diverse landscapes.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- DESTINATION CARDS -->
+
+        <div class="row g-4">
+
+
+            <!-- HIMACHAL PRADESH -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card border-0 shadow rounded-4
+                            overflow-hidden position-relative">
+
+                    <img src="IMAGES/HIMACHAL.jpg"
+                         alt="Himachal Pradesh"
+                         class="w-100 object-fit-cover"
+                         height="420">
+
+                    <div class="position-absolute bottom-0
+                                start-0 w-100 bg-dark
+                                bg-opacity-75 p-4 text-white">
+
+                        <small class="text-warning fw-bold">
+                            THE MOUNTAIN ESCAPE
+                        </small>
+
+                        <h3 class="fw-bold mt-2">
+                            Himachal Pradesh
+                        </h3>
+
+                        <p>
+                            Beyond the mountains.
+                        </p>
+
+                        <hr>
+
+                        <p class="small">
+                            Trekking • Paragliding • Mountain Biking
+                        </p>
+
+                        <a href="#adventures"
+                           class="btn btn-outline-light rounded-pill">
+
+                            Discover
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- UTTARAKHAND -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card border-0 shadow rounded-4
+                            overflow-hidden position-relative">
+
+                    <img src="IMAGES/UTTARAKHAND.jpg"
+                         alt="Uttarakhand"
+                         class="w-100 object-fit-cover"
+                         height="420">
+
+                    <div class="position-absolute bottom-0
+                                start-0 w-100 bg-dark
+                                bg-opacity-75 p-4 text-white">
+
+                        <small class="text-warning fw-bold">
+                            LAND OF THE GODS
+                        </small>
+
+                        <h3 class="fw-bold mt-2">
+                            Uttarakhand
+                        </h3>
+
+                        <p>
+                            Into the Himalayas.
+                        </p>
+
+                        <hr>
+
+                        <p class="small">
+                            Himalayan Treks • Rafting • Camping
+                        </p>
+
+                        <a href="#treks"
+                           class="btn btn-outline-light rounded-pill">
+
+                            Discover
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MAHARASHTRA -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card border-0 shadow rounded-4
+                            overflow-hidden position-relative">
+
+                    <img src="IMAGES/MAHARASHTRA.jpg"
+                         alt="Maharashtra"
+                         class="w-100 object-fit-cover"
+                         height="420">
+
+                    <div class="position-absolute bottom-0
+                                start-0 w-100 bg-dark
+                                bg-opacity-75 p-4 text-white">
+
+                        <small class="text-warning fw-bold">
+                            THE SAHYADRI EXPERIENCE
+                        </small>
+
+                        <h3 class="fw-bold mt-2">
+                            Maharashtra
+                        </h3>
+
+                        <p>
+                            Explore the mighty Sahyadris.
+                        </p>
+
+                        <hr>
+
+                        <p class="small">
+                            Fort Treks • Waterfalls • Camping
+                        </p>
+
+                        <a href="#treks"
+                           class="btn btn-outline-light rounded-pill">
+
+                            Discover
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SIKKIM -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card border-0 shadow rounded-4
+                            overflow-hidden position-relative">
+
+                    <img src="IMAGES/SIKKIM.jpg"
+                         alt="Sikkim"
+                         class="w-100 object-fit-cover"
+                         height="420">
+
+                    <div class="position-absolute bottom-0
+                                start-0 w-100 bg-dark
+                                bg-opacity-75 p-4 text-white">
+
+                        <small class="text-warning fw-bold">
+                            THE HIDDEN HIMALAYAS
+                        </small>
+
+                        <h3 class="fw-bold mt-2">
+                            Sikkim
+                        </h3>
+
+                        <p>
+                            Somewhere among the clouds.
+                        </p>
+
+                        <hr>
+
+                        <p class="small">
+                            High-Altitude Treks • Nature Trails
+                        </p>
+
+                        <a href="#hardlevel"
+                           class="btn btn-outline-light rounded-pill">
+
+                            Discover
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LADAKH -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card border-0 shadow rounded-4
+                            overflow-hidden position-relative">
+
+                    <img src="IMAGES/LADAKH.jpg"
+                         alt="Ladakh"
+                         class="w-100 object-fit-cover"
+                         height="420">
+
+                    <div class="position-absolute bottom-0
+                                start-0 w-100 bg-dark
+                                bg-opacity-75 p-4 text-white">
+
+                        <small class="text-warning fw-bold">
+                            THE HIGH-ALTITUDE ESCAPE
+                        </small>
+
+                        <h3 class="fw-bold mt-2">
+                            Ladakh
+                        </h3>
+
+                        <p>
+                            Land of high passes.
+                        </p>
+
+                        <hr>
+
+                        <p class="small">
+                            Bike Trips • Expeditions • Trekking
+                        </p>
+
+                        <a href="#plan"
+                           class="btn btn-outline-light rounded-pill">
+
+                            Discover
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ANDAMAN ISLANDS -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card border-0 shadow rounded-4
+                            overflow-hidden position-relative">
+
+                    <img src="IMAGES/ANDAMAN.jpg"
+                         alt="Andaman Islands"
+                         class="w-100 object-fit-cover"
+                         height="420">
+
+                    <div class="position-absolute bottom-0
+                                start-0 w-100 bg-dark
+                                bg-opacity-75 p-4 text-white">
+
+                        <small class="text-warning fw-bold">
+                            THE TROPICAL ESCAPE
+                        </small>
+
+                        <h3 class="fw-bold mt-2">
+                            Andaman Islands
+                        </h3>
+
+                        <p>
+                            Escape to paradise.
+                        </p>
+
+                        <hr>
+
+                        <p class="small">
+                            Scuba Diving • Snorkelling • Kayaking
+                        </p>
+
+                        <a href="#water"
+                           class="btn btn-outline-light rounded-pill">
+
+                            Discover
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= END DESTINATIONS SECTION ================= -->
+
+<!-- ================= ABOUT US SECTION ================= -->
+
+<section id="about" class="bg-light py-5">
+
+    <div class="container">
+
+        <!-- ABOUT US MAIN CONTENT -->
+
+        <div class="row align-items-center g-5">
+
+
+            <!-- LEFT SIDE IMAGE -->
+
+            <div class="col-12 col-lg-6">
+
+                <div class="position-relative">
+
+                    <img src="IMAGES/ABOUT.jpg"
+                         alt="PEAKS Adventure Community"
+                         class="w-100 object-fit-cover rounded-4 shadow"
+                         height="550">
+
+                    <div class="position-absolute bottom-0 start-0
+                                bg-success text-white rounded-4
+                                m-3 p-4 shadow">
+
+                        <i class="bi bi-compass fs-2 text-warning"></i>
+
+                        <h4 class="fw-bold mt-2 mb-1">
+                            Explore Beyond.
+                        </h4>
+
+                        <p class="mb-0">
+                            Discover Yourself.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE CONTENT -->
+
+            <div class="col-12 col-lg-6">
+
+                <p class="text-success fw-bold text-uppercase">
+
+                    <i class="bi bi-stars text-warning"></i>
+
+                    The Story Behind PEAKS
+
+                </p>
+
+                <h2 class="display-5 fw-bold text-success mb-4">
+
+                    More Than a Trip.
+                    <br>
+                    A Way of Life.
+
+                </h2>
+
+                <p class="text-secondary fs-5">
+
+                    At PEAKS, we believe the best memories are
+                    made beyond the ordinary.
+
+                </p>
+
+                <p class="text-secondary">
+
+                    From the mighty Himalayas to the beautiful
+                    Sahyadris, from thrilling rivers to endless
+                    skies, our purpose is to bring people closer
+                    to nature through unforgettable adventures
+                    across India.
+
+                </p>
+
+                <hr class="my-4">
+
+
+                <!-- OUR MISSION -->
+
+                <div class="row align-items-center g-3 mb-4">
+
+                    <div class="col-2">
+
+                        <div class="bg-success-subtle text-success
+                                    rounded-3 text-center p-3">
+
+                            <i class="bi bi-compass fs-3"></i>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-10">
+
+                        <h5 class="fw-bold text-success mb-1">
+                            Our Mission
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            Make adventure travel accessible,
+                            enjoyable and meaningful.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- OUR VISION -->
+
+                <div class="row align-items-center g-3 mb-4">
+
+                    <div class="col-2">
+
+                        <div class="bg-warning-subtle text-warning-emphasis
+                                    rounded-3 text-center p-3">
+
+                            <i class="bi bi-binoculars fs-3"></i>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-10">
+
+                        <h5 class="fw-bold text-success mb-1">
+                            Our Vision
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            Inspire people to explore India's
+                            incredible natural landscapes.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- OUR VALUES -->
+
+                <div class="row align-items-center g-3 mb-4">
+
+                    <div class="col-2">
+
+                        <div class="bg-primary-subtle text-primary
+                                    rounded-3 text-center p-3">
+
+                            <i class="bi bi-tree-fill fs-3"></i>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-10">
+
+                        <h5 class="fw-bold text-success mb-1">
+                            Our Values
+                        </h5>
+
+                        <p class="text-secondary mb-0">
+                            Respect nature, support local communities
+                            and travel responsibly.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ACTION BUTTON -->
+
+                <a href="#plan"
+                   class="btn btn-warning rounded-pill
+                          fw-bold px-4 py-3">
+
+                    Start Your Journey
+
+                    <i class="bi bi-arrow-right ms-2"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= WHY CHOOSE PEAKS ================= -->
+
+        <div class="row text-center mt-5 pt-5 mb-4">
+
+            <div class="col-12">
+
+                <p class="text-success fw-bold text-uppercase mb-2">
+                    Adventure With Purpose
+                </p>
+
+                <h2 class="fw-bold text-success">
+                    Why Choose PEAKS?
+                </h2>
+
+                <p class="text-secondary">
+                    Our commitments to every adventure.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="row g-4 text-center">
+
+
+            <!-- SAFETY FIRST -->
+
+            <div class="col-6 col-lg-3">
+
+                <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+
+                    <i class="bi bi-shield-check
+                              display-4 text-success"></i>
+
+                    <h5 class="fw-bold mt-3">
+                        Safety First
+                    </h5>
+
+                    <p class="text-secondary small mb-0">
+                        Prioritising preparation, guidance and
+                        responsible adventure practices.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CURATED TRAILS -->
+
+            <div class="col-6 col-lg-3">
+
+                <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+
+                    <i class="bi bi-map
+                              display-4 text-primary"></i>
+
+                    <h5 class="fw-bold mt-3">
+                        Curated Trails
+                    </h5>
+
+                    <p class="text-secondary small mb-0">
+                        Discover beautiful trails and exciting
+                        experiences across India.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CLEAR PRICING -->
+
+            <div class="col-6 col-lg-3">
+
+                <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+
+                    <i class="bi bi-wallet2
+                              display-4 text-warning"></i>
+
+                    <h5 class="fw-bold mt-3">
+                        Clear Pricing
+                    </h5>
+
+                    <p class="text-secondary small mb-0">
+                        Simple package information for
+                        better travel planning.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- RESPONSIBLE TRAVEL -->
+
+            <div class="col-6 col-lg-3">
+
+                <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+
+                    <i class="bi bi-globe-americas
+                              display-4 text-success"></i>
+
+                    <h5 class="fw-bold mt-3">
+                        Responsible Travel
+                    </h5>
+
+                    <p class="text-secondary small mb-0">
+                        Explore nature while respecting
+                        the environment and local communities.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PACKAGE DETAILS MODAL ================= -->
+
+<div class="modal fade"
+     id="packageModal"
+     tabindex="-1"
+     aria-labelledby="package-name"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-xl
+                modal-dialog-centered
+                modal-dialog-scrollable">
+
+        <div class="modal-content border-0 rounded-4 shadow">
+
+
+            <!-- MODAL HEADER -->
+
+            <div class="modal-header border-0">
+
+                <h5 class="modal-title fw-bold text-success">
+
+                    <i class="bi bi-compass me-2"></i>
+
+                    Explore Your Adventure
+
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+
+            <!-- MODAL BODY -->
+
+            <div class="modal-body p-4">
+
+                <div class="row g-4">
+
+
+                    <!-- PACKAGE IMAGE -->
+
+                    <div class="col-12 col-lg-5">
+
+                        <img id="package-image"
+                             alt="Adventure Package"
+                             class="w-100 object-fit-cover rounded-4"
+                             height="420">
+
+                    </div>
+
+
+                    <!-- PACKAGE INFORMATION -->
+
+                    <div class="col-12 col-lg-7">
+
+
+                        <!-- CATEGORY -->
+
+                        <span id="package-category"
+                              class="badge bg-success mb-3">
+                        </span>
+
+
+                        <!-- PACKAGE NAME -->
+
+                        <h2 id="package-name"
+                            class="display-6 fw-bold text-success">
+                        </h2>
+
+
+                        <!-- LOCATION -->
+
+                        <p class="text-secondary">
+
+                            <i class="bi bi-geo-alt-fill text-success"></i>
+
+                            <span id="package-location"></span>
+
+                        </p>
+
+
+                        <!-- DESCRIPTION -->
+
+                        <p id="package-description"
+                           class="text-secondary">
+                        </p>
+
+
+                        <!-- PACKAGE INFORMATION BOXES -->
+
+                        <div class="row g-3 my-3">
+
+
+                            <!-- DURATION -->
+
+                            <div class="col-6 col-md-4">
+
+                                <div class="bg-light rounded-3
+                                            p-3 text-center h-100">
+
+                                    <i class="bi bi-calendar3
+                                              fs-3 text-success"></i>
+
+                                    <p class="small text-secondary mb-1">
+                                        Duration
+                                    </p>
+
+                                    <h6 id="package-duration"
+                                        class="fw-bold mb-0">
+                                    </h6>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- DIFFICULTY -->
+
+                            <div class="col-6 col-md-4">
+
+                                <div class="bg-light rounded-3
+                                            p-3 text-center h-100">
+
+                                    <i class="bi bi-bar-chart
+                                              fs-3 text-warning"></i>
+
+                                    <p class="small text-secondary mb-1">
+                                        Difficulty
+                                    </p>
+
+                                    <h6 id="package-difficulty"
+                                        class="fw-bold mb-0">
+                                    </h6>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- SEASON -->
+
+                            <div class="col-12 col-md-4">
+
+                                <div class="bg-light rounded-3
+                                            p-3 text-center h-100">
+
+                                    <i class="bi bi-sun
+                                              fs-3 text-primary"></i>
+
+                                    <p class="small text-secondary mb-1">
+                                        Best Season
+                                    </p>
+
+                                    <h6 id="package-season"
+                                        class="fw-bold mb-0">
+                                    </h6>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- INCLUDED FACILITIES -->
+
+                        <h5 class="fw-bold text-success mt-4 mb-3">
+
+                            What's Included?
+
+                        </h5>
+
+                        <div id="package-facilities"
+                             class="row g-3">
+
+                            <!-- FACILITIES GENERATED BY JS -->
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MODAL FOOTER -->
+
+            <div class="modal-footer bg-light border-0">
+
+                <div class="container-fluid">
+
+                    <div class="row align-items-center g-3">
+
+
+                        <!-- PRICE -->
+
+                        <div class="col-12 col-md-6">
+
+                            <small class="text-secondary">
+                                Starting From
+                            </small>
+
+                            <h3 id="package-price"
+                                class="fw-bold text-success mb-0">
+                            </h3>
+
+                            <small class="text-secondary">
+                                Per Person
+                            </small>
+
+                        </div>
+
+
+                        <!-- BOOK NOW -->
+
+                        <div class="col-12 col-md-6">
+
+                            <button type="button"
+                                    id="package-book-btn"
+                                    class="btn btn-warning
+                                           rounded-pill w-100
+                                           py-3 fw-bold">
+
+                                <i class="bi bi-backpack me-2"></i>
+
+                                Book Now
+
+                                <i class="bi bi-arrow-right ms-2"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= END PACKAGE MODAL ================= -->
+
+<!-- ================= TRIP PLANNING MODAL ================= -->
+
+<div class="modal fade"
+     id="tripModal"
+     tabindex="-1"
+     aria-labelledby="trip-modal-title"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-lg
+                modal-dialog-centered
+                modal-dialog-scrollable">
+
+        <div class="modal-content border-0 rounded-4 shadow">
+
+            <!-- HEADER -->
+
+            <div class="modal-header border-0">
+
+                <h4 id="trip-modal-title"
+                    class="fw-bold text-success mb-0">
+
+                    <i class="bi bi-backpack me-2"></i>
+                    Plan Your Adventure
+
+                </h4>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+
+            <!-- BODY -->
+
+            <div class="modal-body p-4">
+
+                <!-- SELECTED PACKAGE -->
+
+                <div class="row g-3 align-items-center
+                            bg-success-subtle rounded-4 p-3 mb-4">
+
+                    <div class="col-4">
+
+                        <img id="trip-image"
+                             alt="Selected adventure"
+                             class="w-100 rounded-3 object-fit-cover"
+                             height="130">
+
+                    </div>
+
+                    <div class="col-8">
+
+                        <h4 id="trip-name"
+                            class="fw-bold text-success">
+                        </h4>
+
+                        <p class="mb-2">
+
+                            <i class="bi bi-geo-alt-fill text-danger"></i>
+
+                            <span id="trip-location"></span>
+
+                        </p>
+
+                        <p class="mb-0">
+
+                            <i class="bi bi-calendar3 text-success"></i>
+
+                            <span id="trip-duration"></span>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TRIP FORM -->
+
+                <form id="trip-form">
+
+                    <div class="row g-4">
+
+                        <!-- TRAVEL DATE -->
+
+                        <div class="col-12 col-md-6">
+
+                            <label for="trip-date"
+                                   class="form-label fw-bold">
+
+                                Travel Date
+
+                            </label>
+
+                            <input type="date"
+                                   id="trip-date"
+                                   class="form-control form-control-lg"
+                                   required>
+
+                        </div>
+
+
+                        <!-- TRAVELLERS -->
+
+                        <div class="col-12 col-md-6">
+
+                            <label for="trip-travellers"
+                                   class="form-label fw-bold">
+
+                                Number of Travellers
+
+                            </label>
+
+                            <input type="number"
+                                   id="trip-travellers"
+                                   class="form-control form-control-lg"
+                                   min="1"
+                                   max="20"
+                                   value="1"
+                                   required>
+
+                        </div>
+
+
+                        <!-- PRICE SUMMARY -->
+
+                        <div class="col-12">
+
+                            <div class="bg-light rounded-4 p-4">
+
+                                <h5 class="fw-bold text-success mb-4">
+
+                                    Price Summary
+
+                                </h5>
+
+                                <div class="d-flex justify-content-between mb-3">
+
+                                    <span>Price per person</span>
+
+                                    <strong id="trip-person-price"></strong>
+
+                                </div>
+
+                                <div class="d-flex justify-content-between mb-3">
+
+                                    <span>Total Travellers</span>
+
+                                    <strong id="trip-count">1</strong>
+
+                                </div>
+
+                                <hr>
+
+                                <div class="d-flex justify-content-between
+                                            align-items-center">
+
+                                    <h5 class="fw-bold mb-0">
+
+                                        Total Amount
+
+                                    </h5>
+
+                                    <h3 id="trip-total"
+                                        class="fw-bold text-success mb-0">
+                                    </h3>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- CONTINUE BUTTON -->
+
+                        <div class="col-12">
+
+                            <button type="submit"
+                                    class="btn btn-warning rounded-pill
+                                           w-100 py-3 fw-bold">
+
+                                Continue Booking
+
+                                <i class="bi bi-arrow-right ms-2"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= END TRIP PLANNING MODAL ================= -->
+
+<!-- ================= TRAVELLER DETAILS MODAL ================= -->
+
+<div class="modal fade"
+     id="travellerModal"
+     tabindex="-1"
+     aria-labelledby="traveller-modal-title"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-lg
+                modal-dialog-centered
+                modal-dialog-scrollable">
+
+        <div class="modal-content border-0 rounded-4 shadow">
+
+            <!-- HEADER -->
+
+            <div class="modal-header border-0">
+
+                <h4 id="traveller-modal-title"
+                    class="fw-bold text-success mb-0">
+
+                    <i class="bi bi-people-fill me-2"></i>
+                    Traveller Details
+
+                </h4>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+
+            <!-- BODY -->
+
+            <div class="modal-body p-4">
+
+                <p class="text-secondary">
+
+                    Enter the details of everyone joining
+                    the adventure.
+
+                </p>
+
+
+                <!-- PACKAGE SUMMARY -->
+
+                <div class="bg-success-subtle rounded-4 p-3 mb-4">
+
+                    <h4 id="traveller-package-name"
+                        class="fw-bold text-success">
+                    </h4>
+
+                    <p id="traveller-package-location"
+                       class="mb-2">
+                    </p>
+
+                    <div class="d-flex justify-content-between">
+
+                        <span id="traveller-package-count"></span>
+
+                        <strong id="traveller-package-total"
+                                class="text-success">
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TRAVELLER FORM -->
+
+                <form id="traveller-form">
+
+
+                    <!-- DYNAMIC TRAVELLER INPUTS -->
+
+                    <div id="traveller-fields"></div>
+
+
+                    <!-- EMERGENCY CONTACT -->
+
+                    <div class="border rounded-4 p-4 mb-4">
+
+                        <h5 class="fw-bold text-success mb-3">
+
+                            <i class="bi bi-telephone-fill me-2"></i>
+                            Emergency Contact
+
+                        </h5>
+
+                        <div class="row g-3">
+
+                            <div class="col-12 col-md-6">
+
+                                <label for="emergency-name"
+                                       class="form-label fw-semibold">
+
+                                    Contact Name
+
+                                </label>
+
+                                <input type="text"
+                                       id="emergency-name"
+                                       class="form-control py-3"
+                                       placeholder="Enter contact name"
+                                       required>
+
+                            </div>
+
+
+                            <div class="col-12 col-md-6">
+
+                                <label for="emergency-mobile"
+                                       class="form-label fw-semibold">
+
+                                    Mobile Number
+
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+                                        +91
+                                    </span>
+
+                                    <input type="tel"
+                                           id="emergency-mobile"
+                                           class="form-control py-3"
+                                           placeholder="Enter mobile number"
+                                           pattern="[0-9]{10}"
+                                           maxlength="10"
+                                           required>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- REVIEW BOOKING BUTTON -->
+
+                    <button type="submit"
+                            class="btn btn-warning rounded-pill
+                                   w-100 py-3 fw-bold">
+
+                        Review Booking
+
+                        <i class="bi bi-arrow-right ms-2"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= END TRAVELLER DETAILS MODAL ================= -->
+
+<!-- ================= FOOTER SECTION ================= -->
+
+<footer class="bg-success text-white">
+
+    <!-- MAIN FOOTER -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="row g-5">
+
+
+                <!-- BRAND INFORMATION -->
+
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <h2 class="display-5 fw-bold">
+
+                        <i class="bi bi-mountains"></i>
+
+                        PEAKS<span class="text-warning">.</span>
+
+                    </h2>
+
+                    <h6 class="text-warning fw-bold mb-3">
+
+                        Discover India. Find Your Peak.
+
+                    </h6>
+
+                    <p class="text-white-50">
+
+                        Explore breathtaking mountains, discover
+                        hidden destinations and experience
+                        unforgettable adventures across India.
+
+                    </p>
+
+
+                    <!-- SOCIAL MEDIA -->
+
+                    <div class="d-flex gap-2 mt-4">
+
+                        <a href="https://www.instagram.com/"
+                           class="btn btn-outline-light rounded-circle"
+                           aria-label="Instagram">
+
+                            <i class="bi bi-instagram"></i>
+
+                        </a>
+
+                        <a href="https://www.facebook.com/"
+                           class="btn btn-outline-light rounded-circle"
+                           aria-label="Facebook">
+
+                            <i class="bi bi-facebook"></i>
+
+                        </a>
+
+                        <a href="https://www.youtube.com/"
+                           class="btn btn-outline-light rounded-circle"
+                           aria-label="YouTube">
+
+                            <i class="bi bi-youtube"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+
+                <div class="col-6 col-md-6 col-lg-2">
+
+                    <h5 class="fw-bold text-warning mb-4">
+
+                        Quick Links
+
+                    </h5>
+
+                    <div class="d-flex flex-column
+                                align-items-start gap-2">
+
+                        <a href="#home"
+                           class="btn btn-outline-light border-0">
+
+                            Home
+
+                        </a>
+
+                        <a href="#treks"
+                           class="btn btn-outline-light border-0">
+
+                            Treks
+
+                        </a>
+
+                        <a href="#adventures"
+                           class="btn btn-outline-light border-0">
+
+                            Adventures
+
+                        </a>
+
+                        <a href="#destinations"
+                           class="btn btn-outline-light border-0">
+
+                            Destinations
+
+                        </a>
+
+                        <a href="#about"
+                           class="btn btn-outline-light border-0">
+
+                            About Us
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- EXPLORE ADVENTURES -->
+
+                <div class="col-6 col-md-6 col-lg-3">
+
+                    <h5 class="fw-bold text-warning mb-4">
+
+                        Explore Adventures
+
+                    </h5>
+
+                    <div class="d-flex flex-column
+                                align-items-start gap-2">
+
+                        <a href="#beginner"
+                           class="btn btn-outline-light border-0">
+
+                            Beginner Treks
+
+                        </a>
+
+                        <a href="#midlevel"
+                           class="btn btn-outline-light border-0">
+
+                            Mid-Level Treks
+
+                        </a>
+
+                        <a href="#hardlevel"
+                           class="btn btn-outline-light border-0">
+
+                            Hard-Level Treks
+
+                        </a>
+
+                        <a href="#land"
+                           class="btn btn-outline-light border-0">
+
+                            Land Adventures
+
+                        </a>
+
+                        <a href="#water"
+                           class="btn btn-outline-light border-0">
+
+                            Water Adventures
+
+                        </a>
+
+                        <a href="#air"
+                           class="btn btn-outline-light border-0">
+
+                            Air Adventures
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- START YOUR JOURNEY -->
+
+                <div class="col-12 col-md-6 col-lg-3">
+
+                    <h5 class="fw-bold text-warning mb-4">
+
+                        Start Your Journey
+
+                    </h5>
+
+                    <p class="text-white-50">
+
+                        The world is waiting outside.
+                        Your next adventure begins here.
+
+                    </p>
+
+                    <a href="#plan"
+                       class="btn btn-warning rounded-pill
+                              fw-bold px-4 py-2 mb-4">
+
+                        <i class="bi bi-backpack me-2"></i>
+
+                        Plan a Trip
+
+                    </a>
+
+                    <p class="mb-3">
+
+                        <i class="bi bi-geo-alt-fill
+                                  text-warning me-2"></i>
+
+                        Made for Exploring India
+
+                    </p>
+
+                    <p class="mb-3">
+
+                        <i class="bi bi-tree-fill
+                                  text-warning me-2"></i>
+
+                        Travel Responsibly
+
+                    </p>
+
+                    <p class="mb-0">
+
+                        <i class="bi bi-heart-fill
+                                  text-warning me-2"></i>
+
+                        Respect Nature
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER DIVIDER -->
+
+    <div class="container">
+
+        <hr class="border-light opacity-50">
+
+    </div>
+
+
+    <!-- BOTTOM FOOTER -->
+
+    <section class="py-3">
+
+        <div class="container">
+
+            <div class="row align-items-center g-3">
+
+                <div class="col-12 col-md-6
+                            text-center text-md-start">
+
+                    <small>
+
+                        &copy; 2026 PEAKS.
+                        All Rights Reserved.
+
+                    </small>
+
+                </div>
+
+                <div class="col-12 col-md-6
+                            text-center text-md-end">
+
+                    <small class="me-3">
+
+                        Made for Adventure Lovers
+
+                        <i class="bi bi-heart-fill
+                                  text-warning"></i>
+
+                    </small>
+
+                    <a href="#home"
+                       class="btn btn-outline-light
+                              rounded-circle"
+                       aria-label="Back to top">
+
+                        <i class="bi bi-arrow-up"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COLOURFUL BOTTOM STRIP -->
+
+    <div class="container-fluid p-0">
+
+        <div class="row g-0">
+
+            <div class="col bg-warning py-1"></div>
+
+            <div class="col bg-info py-1"></div>
+
+            <div class="col bg-danger py-1"></div>
+
+            <div class="col bg-primary py-1"></div>
+
+            <div class="col bg-light py-1"></div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= PAYMENT MODAL ================= -->
+
+<div class="modal fade" id="paymentModal" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered
+                modal-dialog-scrollable">
+
+        <div class="modal-content border-0 rounded-4 shadow">
+
+            <!-- MODAL HEADER -->
+
+            <div class="modal-header border-0 p-4">
+
+                <h4 class="modal-title fw-bold text-success">
+
+                    <i class="bi bi-wallet2 me-2"></i>
+
+                    Complete Your Payment
+
+                </h4>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <!-- MODAL BODY -->
+
+            <div class="modal-body px-4 pb-4">
+
+                <!-- PAYMENT SUMMARY -->
+
+                <div class="bg-success-subtle rounded-4 p-4 mb-4">
+
+                    <small class="text-secondary">
+
+                        Your Selected Adventure
+
+                    </small>
+
+                    <h4 id="payment-package-name"
+                        class="fw-bold text-success mt-2">
+                    </h4>
+
+                    <p class="mb-1">
+
+                        <i class="bi bi-people me-2"></i>
+
+                        <span id="payment-travellers"></span>
+
+                    </p>
+
+                    <p class="mb-0">
+
+                        <i class="bi bi-clock me-2"></i>
+
+                        <span id="payment-duration"></span>
+
+                    </p>
+
+                    <hr>
+
+                    <small class="text-secondary">
+
+                        Total Payable Amount
+
+                    </small>
+
+                    <h2 id="payment-total"
+                        class="fw-bold text-success mt-2 mb-0">
+                    </h2>
+
+                </div>
+
+                <!-- PAYMENT FORM -->
+
+                <form id="payment-form">
+
+                    <h5 class="fw-bold mb-3">
+
+                        Select Payment Method
+
+                    </h5>
+
+                    <!-- UPI -->
+
+                    <label class="border rounded-3 p-3
+                                  d-flex align-items-center
+                                  gap-3 mb-3">
+
+                        <i class="bi bi-phone
+                                  fs-2 text-success"></i>
+
+                        <div class="flex-grow-1">
+
+                            <h6 class="fw-bold mb-1">
+
+                                UPI
+
+                            </h6>
+
+                            <small class="text-secondary">
+
+                                Google Pay, PhonePe, Paytm
+
+                            </small>
+
+                        </div>
+
+                        <input type="radio"
+                               name="payment-method"
+                               value="UPI"
+                               class="form-check-input"
+                               checked
+                               required>
+
+                    </label>
+
+                    <!-- CARD PAYMENT -->
+
+                    <label class="border rounded-3 p-3
+                                  d-flex align-items-center
+                                  gap-3 mb-3">
+
+                        <i class="bi bi-credit-card
+                                  fs-2 text-success"></i>
+
+                        <div class="flex-grow-1">
+
+                            <h6 class="fw-bold mb-1">
+
+                                Debit / Credit Card
+
+                            </h6>
+
+                            <small class="text-secondary">
+
+                                Visa, Mastercard, RuPay
+
+                            </small>
+
+                        </div>
+
+                        <input type="radio"
+                               name="payment-method"
+                               value="Card"
+                               class="form-check-input"
+                               required>
+
+                    </label>
+
+                    <!-- NET BANKING -->
+
+                    <label class="border rounded-3 p-3
+                                  d-flex align-items-center
+                                  gap-3 mb-4">
+
+                        <i class="bi bi-bank
+                                  fs-2 text-success"></i>
+
+                        <div class="flex-grow-1">
+
+                            <h6 class="fw-bold mb-1">
+
+                                Net Banking
+
+                            </h6>
+
+                            <small class="text-secondary">
+
+                                Internet Banking
+
+                            </small>
+
+                        </div>
+
+                        <input type="radio"
+                               name="payment-method"
+                               value="Net Banking"
+                               class="form-check-input"
+                               required>
+
+                    </label>
+
+                    <!-- DEMO PAYMENT NOTICE -->
+
+                    <div class="alert alert-warning small">
+
+                        <i class="bi bi-info-circle me-2"></i>
+
+                        This is a demo payment system.
+                        No real money will be deducted.
+
+                    </div>
+
+                    <!-- PAYMENT BUTTON -->
+
+                    <button type="submit"
+                            id="pay-now-btn"
+                            class="btn btn-success rounded-pill
+                                   fw-bold w-100 py-3">
+
+                        Simulate Payment
+
+                    </button>
+
+                </form>
+
+                <!-- BACK BUTTON -->
+
+                <button type="button"
+                        id="back-summary-btn"
+                        class="btn btn-outline-success
+                               rounded-pill w-100 py-3 mt-3">
+
+                    <i class="bi bi-arrow-left me-2"></i>
+
+                    Back to Booking Summary
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= ACCOUNT MODAL ================= -->
+
+<div class="modal fade" id="accountModal" tabindex="-1"
+     aria-labelledby="account-title" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+
+        <div class="modal-content border-0 rounded-4 shadow">
+
+            <!-- HEADER -->
+
+            <div class="modal-header border-0">
+
+                <h5 class="modal-title fw-bold text-success" id="account-title">
+                    Welcome Explorer
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+            <div class="modal-body p-4">
+
+                <!-- LOGO -->
+
+                <div class="text-center mb-4">
+
+                    <img src="IMAGES/LOGO.png"
+                         alt="PEAKS Logo"
+                         width="150">
+
+                    <h4 class="fw-bold text-success mt-3">
+                        Your Adventure Starts Here
+                    </h4>
+
+                    <p class="text-secondary">
+                        Login or create your PEAKS account.
+                    </p>
+
+                </div>
+
+                <!-- LOGIN AND REGISTER TABS -->
+
+                <ul class="nav nav-pills nav-fill bg-success-subtle
+                           rounded-pill p-2 mb-4" role="tablist">
+
+                    <li class="nav-item" role="presentation">
+
+                        <button type="button"
+                                class="nav-link active rounded-pill"
+                                data-bs-toggle="pill"
+                                data-bs-target="#login-content"
+                                role="tab">
+
+                            Login
+
+                        </button>
+
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+
+                        <button type="button"
+                                class="nav-link rounded-pill"
+                                data-bs-toggle="pill"
+                                data-bs-target="#register-content"
+                                role="tab">
+
+                            Register
+
+                        </button>
+
+                    </li>
+
+                </ul>
+
+                <div class="tab-content">
+
+                    <!-- ================= LOGIN FORM ================= -->
+
+                    <div class="tab-pane fade show active"
+                         id="login-content" role="tabpanel">
+
+                        <form id="login-form">
+
+                            <div class="mb-3">
+
+                                <label for="login-email"
+                                       class="form-label fw-semibold">
+
+                                    Email Address
+
+                                </label>
+
+                                <input type="email"
+                                       id="login-email"
+                                       class="form-control py-3"
+                                       placeholder="Enter email"
+                                       required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label for="login-password"
+                                       class="form-label fw-semibold">
+
+                                    Password
+
+                                </label>
+
+                                <input type="password"
+                                       id="login-password"
+                                       class="form-control py-3"
+                                       placeholder="Enter password"
+                                       minlength="8"
+                                       required>
+
+                                <small class="text-secondary">
+                                    Demo password: PeaksDemo123
+                                </small>
+
+                            </div>
+
+                            <button type="submit"
+                                    class="btn btn-success rounded-pill
+                                           w-100 py-3 fw-bold">
+
+                                Login
+
+                                <i class="bi bi-arrow-right ms-2"></i>
+
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                    <!-- ================= REGISTER FORM ================= -->
+
+                    <div class="tab-pane fade"
+                         id="register-content" role="tabpanel">
+
+                        <form id="register-form">
+
+                            <!-- FULL NAME -->
+
+                            <div class="mb-3">
+
+                                <label for="register-name"
+                                       class="form-label fw-semibold">
+
+                                    Full Name
+
+                                </label>
+
+                                <input type="text"
+                                       id="register-name"
+                                       class="form-control py-3"
+                                       placeholder="Enter full name"
+                                       required>
+
+                            </div>
+
+                            <!-- EMAIL -->
+
+                            <div class="mb-3">
+
+                                <label for="register-email"
+                                       class="form-label fw-semibold">
+
+                                    Email Address
+
+                                </label>
+
+                                <input type="email"
+                                       id="register-email"
+                                       class="form-control py-3"
+                                       placeholder="Enter email"
+                                       required>
+
+                            </div>
+
+                            <!-- MOBILE NUMBER -->
+
+                            <div class="mb-3">
+
+                                <label for="register-mobile"
+                                       class="form-label fw-semibold">
+
+                                    Mobile Number
+
+                                </label>
+
+                                <div class="input-group">
+
+                                    <span class="input-group-text">
+                                        +91
+                                    </span>
+
+                                    <input type="tel"
+                                           id="register-mobile"
+                                           class="form-control py-3"
+                                           placeholder="Enter mobile number"
+                                           pattern="[0-9]{10}"
+                                           maxlength="10"
+                                           required>
+
+                                </div>
+
+                            </div>
+
+                            <!-- PASSWORD -->
+
+                            <div class="mb-3">
+
+                                <label for="register-password"
+                                       class="form-label fw-semibold">
+
+                                    Password
+
+                                </label>
+
+                                <input type="password"
+                                       id="register-password"
+                                       class="form-control py-3"
+                                       placeholder="Enter password"
+                                       minlength="8"
+                                       required>
+
+                                <small class="text-secondary">
+                                    Demo password: PeaksDemo123
+                                </small>
+
+                            </div>
+
+                            <!-- CONFIRM PASSWORD -->
+
+                            <div class="mb-3">
+
+                                <label for="register-confirm-password"
+                                       class="form-label fw-semibold">
+
+                                    Confirm Password
+
+                                </label>
+
+                                <input type="password"
+                                       id="register-confirm-password"
+                                       class="form-control py-3"
+                                       placeholder="Confirm password"
+                                       minlength="8"
+                                       required>
+
+                            </div>
+
+                            <!-- DEMO NOTICE -->
+
+                            <div class="alert alert-warning small">
+
+                                This is a demonstration account.
+                                Please use fictional personal details.
+
+                            </div>
+
+                            <!-- TERMS -->
+
+                            <div class="form-check mb-4">
+
+                                <input type="checkbox"
+                                       class="form-check-input"
+                                       id="register-terms"
+                                       required>
+
+                                <label class="form-check-label"
+                                       for="register-terms">
+
+                                    I understand this is a demo account.
+
+                                </label>
+
+                            </div>
+
+                            <!-- REGISTER BUTTON -->
+
+                            <button type="submit"
+                                    class="btn btn-warning rounded-pill
+                                           w-100 py-3 fw-bold">
+
+                                Create Account
+
+                                <i class="bi bi-arrow-right ms-2"></i>
+
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= END ACCOUNT MODAL ================= -->
+
+<!-- ================= BOOKING SUMMARY MODAL ================= -->
+
+<div class="modal fade" id="bookingModal" tabindex="-1"
+     aria-labelledby="booking-summary-title" aria-hidden="true">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered
+                modal-dialog-scrollable">
+
+        <div class="modal-content border-0 rounded-4 shadow">
+
+            <!-- MODAL HEADER -->
+
+            <div class="modal-header bg-success text-white">
+
+                <h5 class="modal-title fw-bold"
+                    id="booking-summary-title">
+
+                    <i class="bi bi-clipboard-check me-2"></i>
+
+                    Review Your Booking
+
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+            <!-- MODAL BODY -->
+
+            <div class="modal-body p-4">
+
+                <p class="text-secondary mb-4">
+
+                    Please review your booking details before
+                    proceeding to payment.
+
+                </p>
+
+                <!-- ================= PACKAGE DETAILS ================= -->
+
+                <div class="card border-0 bg-light rounded-4 mb-4">
+
+                    <div class="row g-0 align-items-center">
+
+                        <!-- PACKAGE IMAGE -->
+
+                        <div class="col-12 col-md-5">
+
+                            <img id="summary-image"
+                                 alt="Selected Package"
+                                 class="w-100 object-fit-contain rounded-4"
+                                 height="220">
+
+                        </div>
+
+                        <!-- PACKAGE INFORMATION -->
+
+                        <div class="col-12 col-md-7">
+
+                            <div class="card-body p-4">
+
+                                <span class="badge bg-success rounded-pill mb-2">
+
+                                    Selected Package
+
+                                </span>
+
+                                <h4 class="fw-bold text-success"
+                                    id="summary-name">
+                                </h4>
+
+                                <p class="text-secondary">
+
+                                    <i class="bi bi-geo-alt-fill text-danger me-2"></i>
+
+                                    <span id="summary-location"></span>
+
+                                </p>
+
+                                <p class="mb-0">
+
+                                    <i class="bi bi-clock text-success me-2"></i>
+
+                                    <span id="summary-duration"></span>
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ================= TRIP DETAILS ================= -->
+
+                <h5 class="fw-bold text-success mb-3">
+
+                    <i class="bi bi-calendar-check me-2"></i>
+
+                    Trip Details
+
+                </h5>
+
+                <div class="row g-3 mb-4">
+
+                    <!-- TRAVEL DATE -->
+
+                    <div class="col-12 col-md-6">
+
+                        <div class="border rounded-3 p-3 h-100">
+
+                            <small class="text-secondary">
+
+                                Travel Date
+
+                            </small>
+
+                            <h6 class="fw-bold mt-2 mb-0">
+
+                                <i class="bi bi-calendar3 text-success me-2"></i>
+
+                                <span id="summary-date"></span>
+
+                            </h6>
+
+                        </div>
+
+                    </div>
+
+                    <!-- NUMBER OF TRAVELLERS -->
+
+                    <div class="col-12 col-md-6">
+
+                        <div class="border rounded-3 p-3 h-100">
+
+                            <small class="text-secondary">
+
+                                Number of Travellers
+
+                            </small>
+
+                            <h6 class="fw-bold mt-2 mb-0">
+
+                                <i class="bi bi-people-fill text-success me-2"></i>
+
+                                <span id="summary-count"></span>
+
+                            </h6>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ================= TRAVELLER DETAILS ================= -->
+
+                <h5 class="fw-bold text-success mb-3">
+
+                    <i class="bi bi-people me-2"></i>
+
+                    Traveller Details
+
+                </h5>
+
+                <div id="summary-travellers" class="mb-4">
+
+                    <!-- Traveller information will appear here -->
+
+                </div>
+
+                <!-- ================= EMERGENCY CONTACT ================= -->
+
+                <h5 class="fw-bold text-success mb-3">
+
+                    <i class="bi bi-telephone-fill me-2"></i>
+
+                    Emergency Contact
+
+                </h5>
+
+                <div class="border rounded-3 p-3 mb-4">
+
+                    <div class="row g-3">
+
+                        <div class="col-12 col-md-6">
+
+                            <small class="text-secondary">
+
+                                Contact Name
+
+                            </small>
+
+                            <h6 class="fw-bold mt-2 mb-0"
+                                id="summary-emergency-name">
+                            </h6>
+
+                        </div>
+
+                        <div class="col-12 col-md-6">
+
+                            <small class="text-secondary">
+
+                                Mobile Number
+
+                            </small>
+
+                            <h6 class="fw-bold mt-2 mb-0"
+                                id="summary-emergency-mobile">
+                            </h6>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ================= ACCOUNT DETAILS ================= -->
+
+                <h5 class="fw-bold text-success mb-3">
+
+                    <i class="bi bi-envelope me-2"></i>
+
+                    Booking Account
+
+                </h5>
+
+                <div class="border rounded-3 p-3 mb-4">
+
+                    <small class="text-secondary">
+
+                        Registered Email Address
+
+                    </small>
+
+                    <h6 class="fw-bold mt-2 mb-0 text-break"
+                        id="summary-email">
+                    </h6>
+
+                </div>
+
+                <!-- ================= PRICE SUMMARY ================= -->
+
+                <div class="bg-success-subtle rounded-4 p-4">
+
+                    <h5 class="fw-bold text-success mb-4">
+
+                        <i class="bi bi-receipt me-2"></i>
+
+                        Price Summary
+
+                    </h5>
+
+                    <div class="d-flex justify-content-between mb-3">
+
+                        <span>Price Per Person</span>
+
+                        <span class="fw-bold"
+                              id="summary-price">
+                        </span>
+
+                    </div>
+
+                    <div class="d-flex justify-content-between mb-3">
+
+                        <span>Number of Travellers</span>
+
+                        <span class="fw-bold"
+                              id="summary-price-count">
+                        </span>
+
+                    </div>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between
+                                align-items-center">
+
+                        <h5 class="fw-bold text-success mb-0">
+
+                            Total Amount
+
+                        </h5>
+
+                        <h3 class="fw-bold text-success mb-0"
+                            id="summary-total">
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <!-- DEMO NOTICE -->
+
+                <div class="alert alert-warning small mt-4 mb-0">
+
+                    <i class="bi bi-info-circle-fill me-2"></i>
+
+                    This is a demo booking. No real payment
+                    will be collected.
+
+                </div>
+
+            </div>
+
+            <!-- ================= MODAL FOOTER ================= -->
+
+            <div class="modal-footer border-0 p-4">
+
+                <div class="row g-3 w-100">
+
+                    <!-- EDIT DETAILS BUTTON -->
+
+                    <div class="col-12 col-md-6">
+
+                        <button type="button"
+                                id="edit-traveller-btn"
+                                class="btn btn-outline-success rounded-pill
+                                       w-100 py-3 fw-bold">
+
+                            <i class="bi bi-pencil-square me-2"></i>
+
+                            Edit Details
+
+                        </button>
+
+                    </div>
+
+                    <!-- PROCEED TO PAYMENT BUTTON -->
+
+                    <div class="col-12 col-md-6">
+
+                        <button type="button"
+                                id="proceed-payment-btn"
+                                class="btn btn-warning rounded-pill
+                                       w-100 py-3 fw-bold">
+
+                            Proceed to Payment
+
+                            <i class="bi bi-arrow-right ms-2"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= END BOOKING SUMMARY MODAL ================= -->
+
+<!-- ================= BOOKING SUCCESS MODAL ================= -->
+
+<div class="modal fade" id="successModal" tabindex="-1"
+     aria-labelledby="success-title" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered
+                modal-dialog-scrollable">
+
+        <div class="modal-content border-0 rounded-4 shadow">
+
+            <!-- MODAL HEADER -->
+
+            <div class="modal-header border-0">
+
+                <h5 class="modal-title fw-bold text-success"
+                    id="success-title">
+
+                    Booking Confirmation
+
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+            <!-- MODAL BODY -->
+
+            <div class="modal-body p-4">
+
+                <!-- SUCCESS ICON -->
+
+                <div class="text-center mb-4">
+
+                    <div class="d-inline-flex align-items-center
+                                justify-content-center rounded-circle
+                                bg-success-subtle text-success p-4 mb-3">
+
+                        <i class="bi bi-check-circle-fill display-3"></i>
+
+                    </div>
+
+                    <h2 class="fw-bold text-success">
+
+                        Adventure Awaits!
+
+                    </h2>
+
+                    <h5 class="fw-bold">
+
+                        Demo Booking Successful
+
+                    </h5>
+
+                    <p class="text-secondary">
+
+                        Your demo adventure booking has been confirmed.
+                        Get ready to find your peak!
+
+                    </p>
+
+                </div>
+
+                <!-- ================= BOOKING ID ================= -->
+
+                <div class="bg-success-subtle rounded-4
+                            text-center p-4 mb-4">
+
+                    <small class="text-success fw-semibold">
+
+                        YOUR BOOKING ID
+
+                    </small>
+
+                    <h5 class="fw-bold text-success mt-2
+                               mb-0 text-break"
+                        id="success-booking-id">
+                    </h5>
+
+                </div>
+
+                <!-- ================= BOOKING DETAILS ================= -->
+
+                <h5 class="fw-bold text-success mb-3">
+
+                    <i class="bi bi-ticket-perforated me-2"></i>
+
+                    Booking Details
+
+                </h5>
+
+                <div class="border rounded-4 p-4 mb-4">
+
+                    <!-- PACKAGE NAME -->
+
+                    <div class="mb-3">
+
+                        <small class="text-secondary">
+
+                            Selected Package
+
+                        </small>
+
+                        <h6 class="fw-bold mt-1"
+                            id="success-package">
+                        </h6>
+
+                    </div>
+
+                    <hr>
+
+                    <!-- TRAVEL DATE -->
+
+                    <div class="d-flex justify-content-between
+                                align-items-center gap-3 mb-3">
+
+                        <span class="text-secondary">
+
+                            <i class="bi bi-calendar3 text-success me-2"></i>
+
+                            Travel Date
+
+                        </span>
+
+                        <span class="fw-bold text-end"
+                              id="success-date">
+                        </span>
+
+                    </div>
+
+                    <!-- TRAVELLERS -->
+
+                    <div class="d-flex justify-content-between
+                                align-items-center gap-3 mb-3">
+
+                        <span class="text-secondary">
+
+                            <i class="bi bi-people text-success me-2"></i>
+
+                            Travellers
+
+                        </span>
+
+                        <span class="fw-bold"
+                              id="success-travellers">
+                        </span>
+
+                    </div>
+
+                    <!-- PAYMENT METHOD -->
+
+                    <div class="d-flex justify-content-between
+                                align-items-center gap-3 mb-3">
+
+                        <span class="text-secondary">
+
+                            <i class="bi bi-wallet2 text-success me-2"></i>
+
+                            Payment Method
+
+                        </span>
+
+                        <span class="fw-bold text-end"
+                              id="success-method">
+                        </span>
+
+                    </div>
+
+                    <!-- PAYMENT STATUS -->
+
+                    <div class="d-flex justify-content-between
+                                align-items-center gap-3">
+
+                        <span class="text-secondary">
+
+                            Payment Status
+
+                        </span>
+
+                        <span class="badge bg-success rounded-pill">
+
+                            Demo Successful
+
+                        </span>
+
+                    </div>
+
+                    <hr>
+
+                    <!-- TOTAL AMOUNT -->
+
+                    <div class="d-flex justify-content-between
+                                align-items-center gap-3">
+
+                        <h6 class="fw-bold mb-0">
+
+                            Total Amount
+
+                        </h6>
+
+                        <h4 class="fw-bold text-success mb-0"
+                            id="success-amount">
+                        </h4>
+
+                    </div>
+
+                </div>
+
+                <!-- DEMO NOTICE -->
+
+                <div class="alert alert-warning small mb-4">
+
+                    <i class="bi bi-info-circle-fill me-2"></i>
+
+                    This is a demonstration booking.
+                    No real money has been deducted,
+                    and no actual travel reservation has been made.
+
+                </div>
+
+                <!-- EXPLORE MORE BUTTON -->
+
+                <button type="button"
+                        class="btn btn-success rounded-pill
+                               w-100 py-3 fw-bold"
+                        data-bs-dismiss="modal">
+
+                    <i class="bi bi-compass me-2"></i>
+
+                    Explore More Adventures
+
+                </button>
+
+                <!-- THANK YOU MESSAGE -->
+
+                <p class="text-center text-secondary small mt-3 mb-0">
+
+                    Thank you for choosing PEAKS!
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= END BOOKING SUCCESS MODAL ================= -->
+
+<!-- ================= MY BOOKINGS MODAL ================= -->
+
+<div class="modal fade"
+     id="myBookingsModal"
+     tabindex="-1"
+     aria-labelledby="my-bookings-title"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-xl modal-dialog-centered
+                modal-dialog-scrollable">
+
+        <div class="modal-content border-0 rounded-4 shadow">
+
+            <!-- HEADER -->
+
+            <div class="modal-header bg-success text-white">
+
+                <h5 class="modal-title fw-bold"
+                    id="my-bookings-title">
+
+                    <i class="bi bi-ticket-perforated me-2"></i>
+
+                    My Bookings
+
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+            <!-- BODY -->
+
+            <div class="modal-body p-4">
+
+                <h3 class="fw-bold text-success">
+
+                    Your Adventures
+
+                </h3>
+
+                <p class="text-secondary">
+
+                    View your confirmed PEAKS demo bookings.
+
+                </p>
+
+                <!-- TOTAL BOOKINGS -->
+
+                <div class="bg-success-subtle rounded-3 p-3 mb-4">
+
+                    <span class="fw-semibold">
+
+                        Total Bookings:
+
+                    </span>
+
+                    <span class="fw-bold text-success"
+                          id="my-bookings-count">
+
+                        0
+
+                    </span>
+
+                </div>
+
+                <!-- BOOKINGS LIST -->
+
+                <div id="my-bookings-list">
+
+                    <!-- JavaScript will display bookings here -->
+
+                </div>
+
+            </div>
+
+            <!-- FOOTER -->
+
+            <div class="modal-footer border-0">
+
+                <button type="button"
+                        class="btn btn-success rounded-pill px-4"
+                        data-bs-dismiss="modal">
+
+                    <i class="bi bi-compass me-2"></i>
+
+                    Continue Exploring
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= END MY BOOKINGS MODAL ================= -->
+
+<!-- ================= PROFILE MODAL ================= -->
+
+<div class="modal fade"
+     id="profileModal"
+     tabindex="-1"
+     aria-labelledby="profile-title"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content border-0 rounded-4 shadow">
+
+            <!-- HEADER -->
+
+            <div class="modal-header bg-success text-white">
+
+                <h5 class="modal-title fw-bold"
+                    id="profile-title">
+
+                    <i class="bi bi-person-circle me-2"></i>
+
+                    My Profile
+
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+            <!-- BODY -->
+
+            <div class="modal-body p-4">
+
+                <!-- PROFILE ICON -->
+
+                <div class="text-center mb-4">
+
+                    <i class="bi bi-person-circle
+                              display-1 text-success"></i>
+
+                    <h3 class="fw-bold text-success mt-3"
+                        id="profile-name">
+                    </h3>
+
+                    <span class="badge bg-success-subtle
+                                 text-success rounded-pill px-3 py-2">
+
+                        PEAKS Explorer
+
+                    </span>
+
+                </div>
+
+                <!-- EMAIL ADDRESS -->
+
+                <div class="border rounded-3 p-3 mb-3">
+
+                    <small class="text-secondary">
+
+                        <i class="bi bi-envelope me-2"></i>
+
+                        Email Address
+
+                    </small>
+
+                    <h6 class="fw-bold mt-2 mb-0 text-break"
+                        id="profile-email">
+                    </h6>
+
+                </div>
+
+                <!-- MOBILE NUMBER -->
+
+                <div class="border rounded-3 p-3 mb-3">
+
+                    <small class="text-secondary">
+
+                        <i class="bi bi-telephone me-2"></i>
+
+                        Mobile Number
+
+                    </small>
+
+                    <h6 class="fw-bold mt-2 mb-0"
+                        id="profile-mobile">
+                    </h6>
+
+                </div>
+
+                <!-- TOTAL BOOKINGS -->
+
+                <div class="border rounded-3 p-3 mb-4">
+
+                    <small class="text-secondary">
+
+                        <i class="bi bi-ticket-perforated me-2"></i>
+
+                        Total Bookings
+
+                    </small>
+
+                    <h5 class="fw-bold text-success mt-2 mb-0"
+                        id="profile-booking-count">
+
+                        0
+
+                    </h5>
+
+                </div>
+
+                <!-- MY BOOKINGS BUTTON -->
+
+                <button type="button"
+                        id="profile-bookings-btn"
+                        class="btn btn-success rounded-pill
+                               w-100 py-3 fw-bold mb-3">
+
+                    <i class="bi bi-ticket-perforated me-2"></i>
+
+                    My Bookings
+
+                </button>
+
+                <!-- LOGOUT BUTTON -->
+
+                <button type="button"
+                        id="profile-logout-btn"
+                        class="btn btn-outline-danger rounded-pill
+                               w-100 py-3 fw-bold">
+
+                    <i class="bi bi-box-arrow-right me-2"></i>
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= END PROFILE MODAL ================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script src="JS/DATA.JS"></script>
+
+<script src="JS/ACCOUNT.JS"></script>
+
+<script src="JS/BOOKING.JS"></script>
+
+<script src="JS/PAYMENT.JS"></script>
+
+<script src="JS/MY-BOOKINGS.JS"></script>
+
+<script src="JS/PAYMENT.JS"></script>
+
+</body>
+</html>
